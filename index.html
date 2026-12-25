@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Hosters</title>
+<meta name="claude:search" content="A one-page company website for a small Indian software firm that builds Android and web apps, with an about section, its app, contact details, registered office and a privacy policy. Deep navy header band with a drawn phone showing an on-device AI assistant, then clean white sections. A business homepage or corporate landing page.">
+<meta name="description" content="Pixel Hosters is a software firm in Udaipur, Rajasthan, India, building apps including Agni: Local AI & Metapacks and GiveInterview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1530);--soft:light-dark(#f2f4fa,#16204a);--ink:light-dark(#0b1433,#eef1fb);--muted:light-dark(#4a5375,#a9b2d6);--line:light-dark(#e2e6f2,#25305e);--navy:#0b1433;--blue:#3b4fd8;--teal:#4fc1c6;--yellow:#f7e463}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:var(--blue)}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{background:var(--navy);color:#eef1fb}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 20px "Red Hat Display",sans-serif}
+.mark{width:28px;height:28px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.mark i{border-radius:3px;background:var(--teal)}.mark i:nth-child(2){background:var(--yellow)}.mark i:nth-child(3){background:var(--blue)}.mark i:nth-child(4){background:#e8452c}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:#c9d0ee;text-decoration:none;padding:10px 12px;border-radius:8px;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:#fff;background:#1a2552;outline:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;padding:48px 0 72px}
+.hero h1{font-size:clamp(34px,5.4vw,52px);color:#fff}
+.hero p{font-size:18px;color:#c9d0ee;max-width:34em;margin:18px 0 28px}
+.btn{display:inline-block;background:var(--teal);color:var(--navy);font-weight:600;text-decoration:none;padding:12px 20px;border-radius:10px}
+.btn:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.phone{justify-self:center;width:min(100%,260px);aspect-ratio:9/18.5;background:#1a2552;border-radius:34px;padding:12px;box-shadow:0 30px 60px #0006}
+.screen{height:100%;border-radius:24px;background:#f6f7fb;padding:18px 14px;display:flex;flex-direction:column;gap:10px;font-size:13px;color:#0b1433}
+.screen b{font:800 15px "Red Hat Display",sans-serif}
+.chip{font-size:11px;color:#4a5375}
+.msg{padding:9px 12px;border-radius:14px;max-width:85%;line-height:1.4}
+.me{align-self:flex-end;background:#dfe3fb}
+.ai{background:#fff;box-shadow:0 1px 3px #0b143322}
+.bar{margin-top:auto;display:flex;gap:8px;align-items:center;background:#fff;border-radius:999px;padding:8px 8px 8px 14px;color:#5e6585;box-shadow:0 1px 3px #0b143322}
+.bar span{flex:1}.bar i{width:26px;height:26px;border-radius:50%;background:var(--blue)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:18px}
+.lead{font-size:18px;max-width:40em}
+.muted{color:var(--muted)}
+.apps{display:grid;gap:20px}.app{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;background:var(--soft);border-radius:18px;padding:28px}
+.icon{width:72px;height:72px;border-radius:18px;background:linear-gradient(160deg,var(--yellow),#e8452c 55%,var(--blue));display:grid;place-items:center;color:#fff;font:800 30px "Red Hat Display",sans-serif}
+.icon.gi{background:linear-gradient(160deg,var(--teal),var(--blue))}.app h3{font-size:22px;margin-bottom:4px}
+.app p{margin:8px 0 0;max-width:42em}
+.pkg{font-size:14px;color:var(--muted)}
+.tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;color:var(--navy);background:var(--teal);padding:4px 10px;border-radius:999px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.box{background:var(--soft);border-radius:18px;padding:26px}
+.box h3{font-size:20px;margin-bottom:12px}
+dl{margin:0}dt{font-size:14px;color:var(--muted);margin-top:14px}dt:first-child{margin-top:0}dd{margin:2px 0 0;font-weight:500;overflow-wrap:anywhere}
+.policy{max-width:46em}.policy h3{font-size:18px;margin:26px 0 6px}.policy p{margin:0}
+footer{background:var(--navy);color:#a9b2d6;padding:28px 0;font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}.phone{width:min(70%,230px)}.app{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="w">
+    <nav>
+      <a class="brand" href="#"><span class="mark"><i></i><i></i><i></i><i></i></span>Pixel Hosters</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#apps">Apps</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Useful AI products, built in Udaipur.</h1>
+        <p>Pixel Hosters is a software firm in Udaipur, India. We build apps and web products, including Agni, an assistant that works privately on the phone, and GiveInterview, an AI mock interview platform.</p>
+        <a class="btn" href="#apps">See our apps</a>
+      </div>
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <b>Agni</b>
+          <span class="chip">Running on this device</span>
+          <div class="msg me">Remind me to pay the electricity bill on Friday</div>
+          <div class="msg ai">Done. I'll remind you on Friday at 10 AM.</div>
+          <div class="msg me">What's on my list for the weekend?</div>
+          <div class="msg ai">Groceries, a call with Dad, and the gym on Sunday morning.</div>
+          <div class="bar"><span>Ask Agni</span><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="about">
+    <div class="w">
+      <h2>About us</h2>
+      <p class="lead">Pixel Hosters is a registered partnership firm based in Udaipur, Rajasthan, India. We build software products for the web and for Android.</p>
+      <p class="muted lead">Our work centres on practical artificial intelligence: assistants that run on the phone itself, and tools that help people prepare for job interviews.</p>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="w">
+      <h2>Our apps</h2>
+      <div class="apps">
+      <div class="app">
+        <div class="icon" aria-hidden="true">A</div>
+        <div>
+          <h3>Agni: Local AI &amp; Metapacks</h3>
+          <div class="pkg">Android · com.pixelhosters.agni</div>
+          <p>An offline-first AI assistant for Android. Agni runs language models directly on the phone and helps with everyday tasks. Metapacks are knowledge packs that add focused information to the assistant.</p>
+          <span class="tag">In testing on Google Play</span>
+        </div>
+      </div>
+      <div class="app">
+        <div class="icon gi" aria-hidden="true">G</div>
+        <div>
+          <h3>GiveInterview</h3>
+          <div class="pkg">Web · <a href="https://giveinterview.com">giveinterview.com</a></div>
+          <p>An AI mock interview platform. Candidates practise realistic interviews by voice, including case studies for product, analyst and data science roles, and get feedback on how they did.</p>
+          <span class="tag">Live on the web</span>
+        </div>
+      </div>
+      </div>
+      <p class="muted">More apps are on the way.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="w">
+      <h2>Contact</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Get in touch</h3>
+          <dl>
+            <dt>Email</dt>
+            <dd><a href="mailto:contact@giveinterview.com">contact@giveinterview.com</a></dd>
+            <dt>Hours</dt>
+            <dd>Monday to Friday, 10 AM to 6 PM IST</dd>
+          </dl>
+        </div>
+        <div class="box">
+          <h3>Registered office</h3>
+          <dl>
+            <dt>Legal name</dt>
+            <dd>PIXEL HOSTERS (partnership firm)</dd>
+            <dt>Address</dt>
+            <dd>Dewali, near Sagar Vatika, Udaipur, Rajasthan 313001, India</dd>
+            <dt>GSTIN</dt>
+            <dd>08ABHFP0896K1ZN</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="w policy">
+      <h2>Privacy policy</h2>
+      <p class="muted">Last updated: 25 December 2026</p>
+      <h3>This website</h3>
+      <p>This website is for information only. It does not use cookies, analytics or tracking scripts, and it does not collect personal information. Our hosting provider may keep standard server logs, such as IP addresses and request times, for security and reliability.</p>
+      <h3>Our apps</h3>
+      <p>Each of our apps has its own privacy policy that explains what data the app handles and why. You can find it on the app's Google Play listing and inside the app.</p>
+      <h3>Contacting us</h3>
+      <p>If you email us, we use your email address and message only to reply to you. We do not sell personal information or share it with third parties for marketing.</p>
+      <h3>Questions</h3>
+      <p>For any privacy question or request, write to <a href="mailto:contact@giveinterview.com">contact@giveinterview.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">© 2026 PIXEL HOSTERS. Udaipur, Rajasthan, India.</div>
+</footer>
+
+</body>
+</html>
